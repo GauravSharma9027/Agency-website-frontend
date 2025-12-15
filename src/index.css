@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "tailwind-scrollbar";
+/* Base reset */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+
+.dark body {
+    background-color: #111827;
+    color: #99a1af;
+}
